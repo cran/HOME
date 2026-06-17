@@ -19,17 +19,17 @@ overriding values stored in \code{object}.}
 }
 \value{
 An object of class \code{OrphanhoodSensitivity}, a named list with:
-\describe{
-\item{\code{data}}{
-A data frame of estimates for each offset value, with columns
-matching \code{om_estimate_index()$estimates} plus an additional
-column \code{Offset_M} identifying the applied offset in years.
-}
-\item{\code{meta}}{
-A named list of metadata: variable name, offset range, standard
-level, and estimation method.
-}
-}
+  \describe{
+    \item{\code{data}}{
+      A data frame of estimates for each offset value, with columns
+      matching \code{om_estimate_index()$estimates} plus an additional
+      column \code{Offset_M} identifying the applied offset in years.
+    }
+    \item{\code{meta}}{
+      A named list of metadata: variable name, offset range, standard
+      level, and estimation method.
+    }
+  }
 }
 \description{
 Evaluates the sensitivity of orphanhood-based mortality estimates to
@@ -52,5 +52,5 @@ re-estimating indices across a grid of additive offsets.
 }
 \seealso{
 \code{\link{plot.OrphanhoodSensitivity}},
-\code{\link{om_sensitivity_family}}, \code{\link{om_estimate_index}}
+  \code{\link{om_sensitivity_family}}, \code{\link{om_estimate_index}}
 }

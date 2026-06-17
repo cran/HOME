@@ -27,7 +27,7 @@ childbearing. Default: \code{seq(-1.5, 1.5, 0.5)}.}
 }
 \value{
 Invisibly returns the \code{gtable} object produced by
-\code{gridExtra::grid.arrange()}.
+  \code{gridExtra::grid.arrange()}.
 }
 \description{
 Produces a three-panel diagnostic display combining the internal consistency
@@ -50,6 +50,6 @@ om_dashboard(result, index = "30q30", family_type = "UN")
 }
 \seealso{
 \code{\link{om_plot_linearity}},
-\code{\link{om_sensitivity}},
-\code{\link{om_sensitivity_family}}
+  \code{\link{om_sensitivity}},
+  \code{\link{om_sensitivity_family}}
 }

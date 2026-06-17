@@ -10,13 +10,20 @@
 # 0. Package Imports
 # ------------------------------------------------------------------------------
 
-library(shiny)
-library(bslib)
-library(ggplot2)
-library(plotly)
-library(DT)
-library(readxl)
-library(writexl)
+suppressPackageStartupMessages({
+  library(shiny)
+  library(bslib)
+  library(ggplot2)
+  library(plotly)
+  library(DT)
+  library(readxl)
+  library(writexl)
+})
+
+# Restore any functions masked by package conflicts so the app behaves
+# predictably regardless of the user's search path.
+filter <- stats::filter
+layout <- graphics::layout
 
 # ------------------------------------------------------------------------------
 # 1. Constants

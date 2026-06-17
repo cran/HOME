@@ -1,6 +1,6 @@
 Package: HOME
 Title: Harmonized Orphanhood Mortality Estimation
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: 
     person("Tamara", "Vaz",
            email = "tamaravaz.m@gmail.com",
@@ -21,13 +21,15 @@ License: MIT + file LICENSE
 Encoding: UTF-8
 Depends: R (>= 3.5.0)
 Imports: ggplot2, gridExtra
-Suggests: shiny, testthat, DT, readxl, writexl, plotly, scales, bslib
+Suggests: shiny, bslib, plotly, DT, readxl, writexl, scales, testthat
+        (>= 3.0.0), knitr, rmarkdown
+VignetteBuilder: knitr
 URL: https://github.com/tamaravaz/HOME
 BugReports: https://github.com/tamaravaz/HOME/issues
 NeedsCompilation: no
 Config/roxygen2/version: 8.0.0
-Packaged: 2026-05-29 14:07:52 UTC; tvaz
+Packaged: 2026-06-17 10:47:04 UTC; tvaz
 Author: Tamara Vaz [aut, cre]
 Maintainer: Tamara Vaz <tamaravaz.m@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-06-02 11:00:19 UTC
+Date/Publication: 2026-06-17 11:00:02 UTC

@@ -27,7 +27,7 @@ row returns \code{NA} by construction.}
 }
 \value{
 A data frame with columns \code{age_input}, \code{base_age},
-\code{target_age}, \code{prob}, and \code{ref_date}.
+  \code{target_age}, \code{prob}, and \code{ref_date}.
 }
 \description{
 Brass and Hill (1973) orphanhood estimation

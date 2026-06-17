@@ -8,8 +8,8 @@ app_HOME()
 }
 \value{
 This function is called for its side effect of launching a Shiny
-application. It does not return a meaningful value; the return value of
-\code{shiny::runApp()} is returned invisibly.
+  application. It does not return a meaningful value; the return value of
+  \code{shiny::runApp()} is returned invisibly.
 }
 \description{
 Opens the interactive dashboard for indirect adult mortality estimation
@@ -33,5 +33,5 @@ if (interactive()) {
 }
 \seealso{
 \code{\link{om_estimate_index}} for the underlying estimation
-function.
+  function.
 }
